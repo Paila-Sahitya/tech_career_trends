@@ -1,0 +1,12 @@
+#virtual environment
+.venv/
+venv/
+
+#Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# OS and editior files
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
